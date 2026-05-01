@@ -19,8 +19,3 @@ This project is fully reusable.
 
 👉 You only need to configure the `.env` file — no need to change core logic.
 
-### 1. Clone the project
-
-```bash
-git clone https://github.com/your-username/fastapi-auth.git
-cd fastapi-auth
